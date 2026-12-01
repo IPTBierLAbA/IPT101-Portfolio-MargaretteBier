@@ -1,0 +1,6 @@
+{
+  "name": "book-barrier-tracker",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "app.js"
+}
