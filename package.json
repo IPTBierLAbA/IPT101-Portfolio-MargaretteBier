@@ -1,0 +1,19 @@
+{
+  "name": "ipt101-portfolio-margarettebier",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IPTBierLAbA/IPT101-Portfolio-MargaretteBier.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/IPTBierLAbA/IPT101-Portfolio-MargaretteBier/issues"
+  },
+  "homepage": "https://github.com/IPTBierLAbA/IPT101-Portfolio-MargaretteBier#readme"
+}
